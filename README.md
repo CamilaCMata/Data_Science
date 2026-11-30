@@ -1,6 +1,3 @@
-# DATAPREV
-Estudos para Perfil Inteligência da Informação Concurso DATAPREV 2026
-
 # Guia Prático de Ciência de Dados, Machine Learning e Inteligência Artificial
 
 Repositório técnico contendo implementações em Python voltadas à resolução de problemas de Matemática Aplicada, Estatística Inferencial, Aprendizado de Máquina, Deep Learning, Processamento de Linguagem Natural (PLN), Visão Computacional e Engenharia de Dados (ETL).
